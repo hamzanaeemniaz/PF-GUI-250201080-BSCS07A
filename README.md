@@ -1,8 +1,11 @@
 # PF-GUI-250201080-BSCS07A - Pixel Art Gallery Card
 
 Student Name: Hamza Naeem
+
 Roll Number: 250201080
+
 Section: BSCS-07A
+
 
 ## GUI Library
 Raylib 6.2 (C++, MinGW-w64)
